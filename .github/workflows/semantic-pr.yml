@@ -33,6 +33,7 @@ jobs:
             style
             refactor
             perf
+            build
           requireScope: false
           subjectPattern: ^([A-Z]).+$
           subjectPatternError: |
