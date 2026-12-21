@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.9](https://github.com/Kiruyuto/black-modern-vscode/compare/black-modern-vscode-0.1.8...black-modern-vscode-0.1.9) (2026-12-21)
+
+
+### Chores & Maintenance
+
+* Sync VS Code theme defaults ([#31](https://github.com/Kiruyuto/black-modern-vscode/issues/31)) ([c7aa5fe](https://github.com/Kiruyuto/black-modern-vscode/commit/c7aa5fe4b87910be446bd83b83065d4d01b23f19))
+
 ## [0.1.8](https://github.com/Kiruyuto/black-modern-vscode/compare/black-modern-vscode-0.1.7...black-modern-vscode-0.1.8) (2026-10-06)
 
 
