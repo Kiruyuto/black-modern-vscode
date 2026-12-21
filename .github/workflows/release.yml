@@ -24,7 +24,7 @@ jobs:
 
     steps:
       - name: "Generate App Token"
-        uses: actions/create-github-app-token@v3.3.0
+        uses: actions/create-github-app-token@v3.5.0
         id: generate-token
         with:
           client-id: ${{ secrets.BOT_ClientId }}
@@ -34,7 +34,7 @@ jobs:
           permission-pull-requests: write
 
       - name: "Run release-please"
-        uses: googleapis/release-please-action@v5.0.0
+        uses: googleapis/release-please-action@v5.0.4
         id: run-release-please
         with:
           token: ${{ steps.generate-token.outputs.token }}
@@ -65,9 +65,9 @@ jobs:
           persist-credentials: false
 
       - name: "Set up Node.js"
-        uses: actions/setup-node@v7.1.0
+        uses: actions/setup-node@v7.2.0
         with:
-          node-version: 24.22.2
+          node-version: 24.24.0
           package-manager-cache: false
 
       - name: "Publish theme to VS Code Marketplace"
