@@ -55,7 +55,7 @@ jobs:
           echo "sha=$sha" >> "$GITHUB_OUTPUT"
 
       - name: "Generate App Token"
-        uses: actions/create-github-app-token@v3.3.0
+        uses: actions/create-github-app-token@v3.5.0
         id: generate-token
         with:
           client-id: ${{ secrets.BOT_ClientId }}
@@ -66,7 +66,7 @@ jobs:
 
       - name: "Create synchronization pull request"
         id: create-pull-request
-        uses: peter-evans/create-pull-request@v8.1.1
+        uses: peter-evans/create-pull-request@v8.1.4
         with:
           token: ${{ steps.generate-token.outputs.token }}
           path: "destination"
